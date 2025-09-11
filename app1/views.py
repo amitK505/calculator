@@ -25,4 +25,4 @@ def calculator(request):
         print("invalid input")
 
 
-    return render(request,'cal.html',{'sn':s})
+    return render(request,'index.html',{'sn':s})
